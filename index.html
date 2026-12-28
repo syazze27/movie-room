@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000e11">
+<title>Movie Room</title>
+<link rel="icon" href="img/s6.webp"><link rel="stylesheet" href="style.css">
+</head><body data-page="start" data-bg="start">
+
+<section id="card">
+  <svg id="garland" viewBox="0 0 420 84" aria-hidden="true"></svg>
+  <p id="eyebrow">Movie Room</p>
+  <h1 id="title">Movie Room</h1>
+  <p id="sub" role="status"></p>
+  <input id="linkIn" class="field" type="text" inputmode="url" autocomplete="off" placeholder="Paste the room link" aria-label="Room link">
+  <input id="codeIn" class="field" type="text" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="Room code" aria-label="Room code">
+  <div id="invite"><span class="i link"></span><span class="url"></span><button class="copy gold"><span class="i copyi"></span><b>Copy link</b></button></div>
+  <label id="codeRow"><span class="i lock"></span>Room code <input id="myCode" type="text" inputmode="numeric" maxlength="6" autocomplete="off"></label>
+  <button id="go" class="big gold"><span class="i"></span><b></b></button>
+  <button id="alt" class="big"><span class="i"></span><b></b></button>
+  <div id="row"><span class="count"><span class="i people"></span><b></b></span><button class="mic"><span class="i mici"></span><b>Mute mic</b></button></div>
+  <p id="micNote"><span class="i mici"></span>Your mic turns on when you enter.</p>
+  <p id="lapNote">To share your screen, use a laptop or the Android app.</p>
+</section>
+
+<section id="play">
+  <header><div><strong>Movie Room</strong><small id="sharingNow">Sharing your screen</small></div>
+    <div class="right"><button class="copy share"><span class="i copyi"></span><b>Copy link</b></button><span id="chip" class="share"><span class="i lock"></span><b></b></span><span class="count"><span class="i people"></span><b></b></span></div></header>
+  <div id="tv"><button id="cats" aria-label="Tap the cats to meow"><img src="img/cats.webp" alt=""></button>
+    <div id="screen"><video id="video" playsinline autoplay></video><div id="phoneMsg"><strong>Your partner can see your screen</strong><p>Go to your home screen and open your movie. Your mic stays on, and Movie Room keeps running.</p><p>Wear earphones so the movie doesn’t echo.</p></div><div id="float" aria-hidden="true"></div></div></div>
+  <div id="bar" role="group" aria-label="Stickers"></div>
+  <footer>
+    <button class="mic"><span class="i mici"></span><b>Mute mic</b></button>
+    <label id="volBox"><span class="i vol"></span><span>Movie volume<input id="vol" type="range" min="0" max="1" step="0.05" value="1"></span></label>
+    <label id="voiceBox"><span class="i talk"></span><span>Partner’s voice volume<input id="voiceVol" type="range" min="0" max="1" step="0.05" value="1"></span></label>
+    <button id="snd" aria-pressed="false">Sticker sound on</button>
+    <button id="change" class="gold"><span class="i tab"></span>Change tab</button>
+    <button id="stop"><span class="i stopi"></span>Stop sharing</button>
+    <button id="full" class="gold"><span class="i fulli"></span>Full screen</button>
+  </footer>
+  <p id="turn">Turn your phone sideways for a bigger movie</p>
+</section>
+<audio id="voice" autoplay></audio>
+<script src="peerjs.min.js"></script><script src="app.js"></script>
+</body></html>
